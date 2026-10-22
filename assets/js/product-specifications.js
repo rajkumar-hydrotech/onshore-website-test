@@ -134,6 +134,24 @@ $(document).ready(function () {
         }
     }
 
+    // ─── Product WhatsApp chat box ─────────────────────────────────────────
+    function setupProductWhatsApp(name, nameAr) {
+        const msgEl = document.querySelector('#wa-popup .wa-message');
+        const linkEl = document.querySelector('#wa-popup .wa-start-chat');
+        if (!msgEl || !linkEl) return;
+        // Marks this as the product WhatsApp box: shown to guests only (hidden via body.user-logged-in)
+        const widget = msgEl.closest('.whatsapp-widget');
+        if (widget) widget.classList.add('wa-product-widget');
+        const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+        msgEl.innerHTML = `Any questions related to <strong class="wa-product-name">${esc(name)}?</strong>`
+            + `<span class="wa-msg-sub">Chat with us on WhatsApp — no registration needed.</span>`
+            + `<span dir="rtl" class="wa-msg-ar">هل لديك استفسار عن هذا المنتج؟ تواصل معنا عبر واتساب</span>`;
+        const pageUrl = window.location.origin + window.location.pathname;
+        const text = `Hello, I would like more information about this product:\n${name}\n${pageUrl}`;
+        linkEl.href = 'https://wa.me/966544580607?text=' + encodeURIComponent(text);
+        linkEl.innerHTML = '<i class="fa-brands fa-whatsapp"></i> WhatsApp Us <span dir="rtl" style="font-weight:500;">| واتساب</span>';
+    }
+
     function renderProductDetails(p) {
         // 1. Basic Info
         const name = p.item_name || p.name || 'Product';
@@ -189,6 +207,9 @@ $(document).ready(function () {
 
         // Update document title
         document.title = `${name} | Onshore Technical Supplies`;
+
+        // Product-specific WhatsApp box: ask about THIS product, no login needed
+        setupProductWhatsApp(name, nameArBanner);
 
         // Update meta description with rich content
         let metaDesc = '';
