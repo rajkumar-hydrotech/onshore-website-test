@@ -151,8 +151,8 @@ var QuoteCart = (function ($) {
                                             <span dir="rtl" style="font-size: 13px; color: #888; font-weight: 500;">بيانات الاتصال</span>
                                         </div>
                                         <div style="font-size: 12px; color: #666; margin-top: 4px;">
-                                            FILL DETAILS TO SEND A QUOTATION TO YOUR EMAIL INBOX<br>
-                                            <span dir="rtl" style="display: inline-block; margin-top: 2px;">يرجى تعبئة النموذج أدناه وسنقوم بإرسال عرض السعر لك قريباً.</span>
+                                            FILL IN YOUR DETAILS — OUR SALES TEAM WILL CONTACT YOU WITH A QUOTATION<br>
+                                            <span dir="rtl" style="display: inline-block; margin-top: 2px;">يرجى تعبئة بياناتك وسيتواصل معك فريق المبيعات بعرض السعر.</span>
                                         </div>
                                     </div>
                                     <div style="color: #0177c6; font-size: 24px; opacity: 0.8;"><i class="ri-file-text-line"></i></div>

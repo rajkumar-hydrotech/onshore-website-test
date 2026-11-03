@@ -511,6 +511,11 @@ if (productPageSearch) {
 
     function createAndShowToast() {
         if (hasTriggered) return;
+        // Wait for the cookie popup to be answered first, so the two don't stack at the bottom
+        if (typeof window.onshoreCookieChoiceMade === 'function' && !window.onshoreCookieChoiceMade()) {
+            window.addEventListener('onshore_cookie_choice', createAndShowToast, { once: true });
+            return;
+        }
         hasTriggered = true;
 
         if (document.getElementById('leadFloatingToast')) return;
@@ -615,4 +620,81 @@ if (productPageSearch) {
         window.removeEventListener('scroll', onScrollCheck);
         createAndShowToast();
     }, 15000);
+})();
+
+
+// --- COOKIE CONSENT POPUP (Google Consent Mode v2) ---
+// Pages set consent to "denied" by default (snippet before Google Tag Manager); this popup asks the visitor
+// and updates consent. Choice is stored in localStorage 'onshore_cookie_consent' = 'accepted' | 'rejected'.
+(function () {
+    var KEY = 'onshore_cookie_consent';
+    function getChoice() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+    window.onshoreCookieChoiceMade = function () { return !!getChoice(); };
+
+    function applyConsent(accepted) {
+        var g = accepted ? 'granted' : 'denied';
+        window.dataLayer = window.dataLayer || [];
+        if (typeof window.gtag !== 'function') window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('consent', 'update', { ad_storage: g, ad_user_data: g, ad_personalization: g, analytics_storage: g });
+        window.dataLayer.push({ event: accepted ? 'cookie_consent_accepted' : 'cookie_consent_rejected' });
+    }
+
+    function choose(accepted) {
+        try { localStorage.setItem(KEY, accepted ? 'accepted' : 'rejected'); } catch (e) { }
+        applyConsent(accepted);
+        var el = document.getElementById('cookie-consent');
+        if (el) { el.classList.remove('show'); setTimeout(function () { el.remove(); }, 300); }
+        window.dispatchEvent(new CustomEvent('onshore_cookie_choice', { detail: { accepted: accepted } }));
+    }
+
+    function showPopup() {
+        if (document.getElementById('cookie-consent')) return;
+        var style = document.createElement('style');
+        style.textContent =
+            '#cookie-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:100002;max-width:720px;margin:0 auto;background:#fff;border:1px solid #e2e8f0;border-radius:14px;box-shadow:0 12px 40px rgba(15,23,42,.18);padding:16px 18px;font-family:"Outfit",sans-serif;display:flex;align-items:center;gap:16px;opacity:0;transform:translateY(20px);transition:opacity .3s ease,transform .3s ease;}' +
+            '#cookie-consent.show{opacity:1;transform:none;}' +
+            '#cookie-consent .cc-icon{flex-shrink:0;width:40px;height:40px;border-radius:50%;background:#e8f4fc;color:#0177c6;display:flex;align-items:center;justify-content:center;font-size:20px;}' +
+            '#cookie-consent .cc-text{flex:1;min-width:0;font-size:13px;line-height:1.5;color:#475569;}' +
+            '#cookie-consent .cc-text strong{display:block;color:#0f172a;font-size:14px;margin-bottom:2px;}' +
+            '#cookie-consent .cc-text [dir=rtl]{display:block;margin-top:4px;font-size:12px;color:#64748b;}' +
+            '#cookie-consent .cc-actions{display:flex;gap:8px;flex-shrink:0;}' +
+            '#cookie-consent button{font-family:inherit;font-size:13px;font-weight:700;border-radius:8px;padding:9px 16px;cursor:pointer;white-space:nowrap;}' +
+            '#cookie-consent .cc-reject{background:#fff;color:#475569;border:1px solid #cbd5e1;}' +
+            '#cookie-consent .cc-reject:hover{border-color:#0177c6;color:#0177c6;}' +
+            '#cookie-consent .cc-accept{background:#0177c6;color:#fff;border:1px solid #0177c6;}' +
+            '#cookie-consent .cc-accept:hover{background:#015fa3;}' +
+            '#cookie-consent button:focus-visible{outline:2px solid #0177c6;outline-offset:2px;}' +
+            '@media(max-width:768px){#cookie-consent{bottom:84px;left:10px;right:10px;flex-direction:column;align-items:stretch;gap:10px;padding:14px;}#cookie-consent .cc-icon{display:none;}#cookie-consent .cc-actions{justify-content:stretch;}#cookie-consent button{flex:1;}}';
+        document.head.appendChild(style);
+
+        var box = document.createElement('div');
+        box.id = 'cookie-consent';
+        box.setAttribute('role', 'dialog');
+        box.setAttribute('aria-live', 'polite');
+        box.setAttribute('aria-label', 'Cookie consent');
+        box.innerHTML =
+            '<div class="cc-icon"><i class="ri-shield-check-line"></i></div>' +
+            '<div class="cc-text"><strong>We use cookies</strong>' +
+            'We use cookies to keep the site working and, with your permission, to understand how visitors use it and improve our service.' +
+            '<span dir="rtl">نستخدم ملفات تعريف الارتباط لتشغيل الموقع، وبموافقتك لفهم استخدام الزوار للموقع وتحسين خدماتنا.</span></div>' +
+            '<div class="cc-actions">' +
+            '<button type="button" class="cc-reject">Reject <span dir="rtl">| رفض</span></button>' +
+            '<button type="button" class="cc-accept">Accept <span dir="rtl">| قبول</span></button>' +
+            '</div>';
+        document.body.appendChild(box);
+        box.querySelector('.cc-accept').addEventListener('click', function () { choose(true); });
+        box.querySelector('.cc-reject').addEventListener('click', function () { choose(false); });
+        requestAnimationFrame(function () { box.classList.add('show'); });
+    }
+
+    // Let visitors change their mind later, e.g. from a "Cookie settings" link: onclick="openCookieSettings()"
+    window.openCookieSettings = function () {
+        try { localStorage.removeItem(KEY); } catch (e) { }
+        showPopup();
+    };
+
+    var choice = getChoice();
+    if (choice) { applyConsent(choice === 'accepted'); return; }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(showPopup, 800); });
+    else setTimeout(showPopup, 800);
 })();
