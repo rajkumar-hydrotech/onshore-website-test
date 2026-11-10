@@ -418,7 +418,7 @@ $(document).ready(function () {
             { label: 'SKU | رمز المنتج', value: p.custom_sku },
             { label: 'Model Number | رقم الموديل', value: p.custom_model_number },
             { label: 'Stock Status | حالة المخزون', value: p.stock > 0 ? 'In Stock | متوفر' : 'Contact for Availability | تواصل لمعرفة التوفر' },
-            { label: 'Delivery | التوصيل', value: 'Delivery will be done within 3-4 working days | سيتم التوصيل خلال 3-4 أيام عمل' },
+            { label: 'Delivery | التوصيل', value: 'Delivery within 2-3 days | التوصيل خلال 2-3 أيام' },
             { label: 'Price | السعر', value: p.price > 0 ? `Contact for Price | تواصل لمعرفة السعر` : 'Request a Quote | طلب عرض سعر' }
         ];
 
