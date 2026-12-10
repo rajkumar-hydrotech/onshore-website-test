@@ -27,32 +27,32 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
     <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
 
-    <!-- SEO Title & Meta -->
-    <title>Europull 3-Phase Motorized Trolley (1T – 5T) | Models 15ET1–15ET5 | Onshore Technical Supplies KSA</title>
+    <!-- Buyer-Intent SEO Title & Meta -->
+    <title>3-Phase Motorized Trolley (1T–5T) | Europull Electric Hoist Trolley 415V KSA</title>
     <meta name="description"
-        content="Europull 3-Phase Motorized Trolley (1T – 5T, 415V/3Ph/50Hz) with pendant remote and control cable. Compare all 4 models: 1T (15ET1), 2T (15ET2), 3T (15ET3), and 5T (15ET5) supplied across Saudi Arabia by Onshore Technical Supplies.">
+        content="3-phase motorized beam trolley for overhead hoists and chain blocks in 1 ton, 2 ton, 3 ton, and 5 ton capacities (415V/3Ph/50Hz) with remote and control cable. Europull SKUs 15ET1, 15ET2, 15ET3, 15ET5 in Saudi Arabia.">
     <meta name="keywords"
-        content="Europull 3-Phase Motorized Trolley, Europull motorized trolley 1T 2T 3T 5T, 15ET1, 15ET2, 15ET3, 15ET5, Model EPT, Model EPC-ET, 415V 3-phase 50Hz electric trolley KSA, chain blocks hoists trolleys Saudi Arabia, Onshore Technical Supplies">
+        content="3 phase motorized trolley, electric hoist trolley 415v, motorized beam trolley 1t 2t 3t 5t, europull trolley ksa, 15ET1, 15ET2, 15ET3, 15ET5, overhead lifting trolley saudi arabia">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 
     <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="product">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="Onshore Technical Supplies">
-    <meta property="og:title" content="Europull 3-Phase Motorized Trolley (1T – 5T) | Onshore Technical Supplies KSA">
+    <meta property="og:title" content="3-Phase Motorized Trolley (1T–5T) | Europull Electric Hoist Trolley KSA">
     <meta property="og:description"
-        content="Full technical guide, comparison matrix, and RFQ options for Europull 3-Phase Motorized Trolleys (1T, 2T, 3T, 5T — SKUs 15ET1, 15ET2, 15ET3, 15ET5) in Saudi Arabia.">
+        content="Motorized beam trolleys in 1T, 2T, 3T, and 5T (415V/3Ph/50Hz) with pendant remote and control cable. Supplied across Dammam, Jubail, Riyadh &amp; Jeddah.">
     <meta property="og:url" content="https://www.onshoretechnical.com/product-range/chain-blocks-hoists-trolleys/europull-motorized-trolley/">
     <meta property="og:image" content="https://www.onshoretechnical.com/assets/img/logo.png">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Europull 3-Phase Motorized Trolley (1T – 5T) | Onshore Technical Supplies">
+    <meta name="twitter:title" content="3-Phase Motorized Trolley (1T–5T) | Europull Electric Hoist Trolley KSA">
     <meta name="twitter:description"
-        content="Compare all 4 Europull 3-Phase Motorized Trolley models (15ET1, 15ET2, 15ET3, 15ET5) rated at 415V/3Ph/50Hz with remote and control cable in KSA.">
+        content="3-phase motorized trolleys (1T–5T, 415V/3Ph/50Hz) with remote and control cable. SKUs 15ET1, 15ET2, 15ET3, 15ET5 in KSA.">
     <meta name="twitter:image" content="https://www.onshoretechnical.com/assets/img/logo.png">
 
-    <!-- SEO + AEO + GEO + AIO Unified JSON-LD Knowledge Graph -->
+    <!-- SEO + AEO + GEO + AIO Structured Data -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -72,44 +72,16 @@
             "postalCode": "32242",
             "addressCountry": "SA"
           },
-          "areaServed": [
-            { "@type": "City", "name": "Dammam" },
-            { "@type": "City", "name": "Jubail" },
-            { "@type": "City", "name": "Al Khobar" },
-            { "@type": "City", "name": "Ras Tanura" },
-            { "@type": "City", "name": "Riyadh" },
-            { "@type": "City", "name": "Jeddah" },
-            { "@type": "Country", "name": "Saudi Arabia" }
-          ]
+          "areaServed": ["Dammam", "Jubail", "Al Khobar", "Ras Tanura", "Riyadh", "Jeddah", "Saudi Arabia"]
         },
         {
           "@type": "BreadcrumbList",
           "@id": "https://www.onshoretechnical.com/product-range/chain-blocks-hoists-trolleys/europull-motorized-trolley/#breadcrumb",
           "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://www.onshoretechnical.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Products",
-              "item": "https://www.onshoretechnical.com/products.html"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "Chain Blocks, Hoists & Trolleys",
-              "item": "https://www.onshoretechnical.com/product-range/chain-blocks-hoists-trolleys/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 4,
-              "name": "Europull 3-Phase Motorized Trolley (1T – 5T)",
-              "item": "https://www.onshoretechnical.com/product-range/chain-blocks-hoists-trolleys/europull-motorized-trolley/"
-            }
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.onshoretechnical.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.onshoretechnical.com/products.html" },
+            { "@type": "ListItem", "position": 3, "name": "Chain Blocks, Hoists & Trolleys", "item": "https://www.onshoretechnical.com/product-range/chain-blocks-hoists-trolleys/" },
+            { "@type": "ListItem", "position": 4, "name": "Europull 3-Phase Motorized Trolley (1T – 5T)", "item": "https://www.onshoretechnical.com/product-range/chain-blocks-hoists-trolleys/europull-motorized-trolley/" }
           ]
         },
         {
@@ -117,25 +89,16 @@
           "@id": "https://www.onshoretechnical.com/product-range/chain-blocks-hoists-trolleys/europull-motorized-trolley/#product",
           "name": "Europull 3-Phase Motorized Trolley (1T – 5T)",
           "alternateName": [
-            "Europull Electric Trolley 1T-5T",
+            "3-Phase Motorized Beam Trolley",
+            "Electric Hoist Trolley 415V",
             "Europull EPT Motorized Trolley",
             "Europull EPC-ET Motorized Trolley"
           ],
           "sku": "15ET1-15ET5",
           "mpn": "EPT / EPC-ET",
           "category": "Chain Blocks, Hoists & Trolleys",
-          "description": "The Europull 3-Phase Motorized Trolley (1T – 5T) is an industrial beam-travel trolley system operating on 415V / 3-Phase / 50Hz power and supplied with a pendant remote and control cable. Available in 1 Ton (15ET1), 2 Ton (15ET2), 3 Ton (15ET3), and 5 Ton (15ET5) configurations for overhead hoists and chain blocks in Saudi Arabia.",
-          "brand": {
-            "@type": "Brand",
-            "name": "Europull"
-          },
-          "additionalProperty": [
-            { "@type": "PropertyValue", "name": "Rated Capacity Range", "value": "1 Ton, 2 Ton, 3 Ton, 5 Ton (1T – 5T)" },
-            { "@type": "PropertyValue", "name": "Power Supply", "value": "415V / 3-Phase / 50Hz" },
-            { "@type": "PropertyValue", "name": "Included Controls", "value": "Pendant Remote and Control Cable" },
-            { "@type": "PropertyValue", "name": "Series Models", "value": "EPT (1T, 2T) and EPC-ET (3T, 5T)" },
-            { "@type": "PropertyValue", "name": "ERP SKUs", "value": "15ET1, 15ET2, 15ET3, 15ET5" }
-          ],
+          "description": "3-phase motorized trolley for overhead hoists and chain blocks in 1T, 2T, 3T, and 5T capacities (415V / 3-Phase / 50Hz) with remote and control cable, supplied in Saudi Arabia by Onshore Technical Supplies.",
+          "brand": { "@type": "Brand", "name": "Europull" },
           "offers": {
             "@type": "AggregateOffer",
             "priceCurrency": "SAR",
@@ -148,45 +111,25 @@
               "@type": "Product",
               "name": "EUROPULL MOTORIZED TROLLEY, MODEL - EPT W/REMOTE AND CONTROL CABLE, 1TON, 415V/3PHASE/50HZ - 15ET1",
               "sku": "15ET1",
-              "model": "EPT",
-              "brand": { "@type": "Brand", "name": "Europull" },
-              "additionalProperty": [
-                { "@type": "PropertyValue", "name": "Capacity", "value": "1 Ton" },
-                { "@type": "PropertyValue", "name": "Voltage", "value": "415V / 3-Phase / 50Hz" }
-              ]
+              "model": "EPT"
             },
             {
               "@type": "Product",
               "name": "EUROPULL MOTORIZED TROLLEY, MODEL - EPT W/REMOTE AND CONTROL CABLE, 2 TON, 415V/3PHASE/50HZ - 15ET2",
               "sku": "15ET2",
-              "model": "EPT",
-              "brand": { "@type": "Brand", "name": "Europull" },
-              "additionalProperty": [
-                { "@type": "PropertyValue", "name": "Capacity", "value": "2 Ton" },
-                { "@type": "PropertyValue", "name": "Voltage", "value": "415V / 3-Phase / 50Hz" }
-              ]
+              "model": "EPT"
             },
             {
               "@type": "Product",
               "name": "EUROPULL MOTORIZED TROLLEY, MODEL - EPC-ET W/REMOTE AND CONTROL CABLE, 3TON, 415V/3PHASE/50HZ - 15ET3",
               "sku": "15ET3",
-              "model": "EPC-ET",
-              "brand": { "@type": "Brand", "name": "Europull" },
-              "additionalProperty": [
-                { "@type": "PropertyValue", "name": "Capacity", "value": "3 Ton" },
-                { "@type": "PropertyValue", "name": "Voltage", "value": "415V / 3-Phase / 50Hz" }
-              ]
+              "model": "EPC-ET"
             },
             {
               "@type": "Product",
               "name": "EUROPULL MOTORIZED TROLLEY, MODEL - EPC-ET W/REMOTE AND CONTROL CABLE, 5TON, 415V/3PHASE/50HZ -15ET5",
               "sku": "15ET5",
-              "model": "EPC-ET",
-              "brand": { "@type": "Brand", "name": "Europull" },
-              "additionalProperty": [
-                { "@type": "PropertyValue", "name": "Capacity", "value": "5 Ton" },
-                { "@type": "PropertyValue", "name": "Voltage", "value": "415V / 3-Phase / 50Hz" }
-              ]
+              "model": "EPC-ET"
             }
           ]
         },
@@ -196,42 +139,26 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "What models and capacities are included in the Europull 3-Phase Motorized Trolley (1T – 5T) range?",
+              "name": "How do I pick between a 1T, 2T, 3T, or 5T motorized trolley?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The Europull 3-Phase Motorized Trolley range covers four capacities across two model designations: 1 Ton (Model EPT, SKU 15ET1), 2 Ton (Model EPT, SKU 15ET2), 3 Ton (Model EPC-ET, SKU 15ET3), and 5 Ton (Model EPC-ET, SKU 15ET5)."
+                "text": "Match the trolley capacity to the combined weight of your hoist or chain block plus the heaviest load you lift along the beam. This Europull range offers 1T (15ET1) and 2T (15ET2) in Model EPT, and 3T (15ET3) and 5T (15ET5) in Model EPC-ET."
               }
             },
             {
               "@type": "Question",
-              "name": "What electrical power supply and controls come with Europull motorized trolleys?",
+              "name": "Does this electric trolley run on standard 415V 3-phase power in Saudi Arabia?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "All four Europull motorized trolley models (15ET1, 15ET2, 15ET3, and 15ET5) are rated for 415V / 3-Phase / 50Hz industrial power and are supplied complete with a pendant remote and control cable."
+                "text": "Yes. All four Europull motorized trolley models (15ET1, 15ET2, 15ET3, and 15ET5) operate on 415V / 3-Phase / 50Hz power and include a pendant remote and control cable."
               }
             },
             {
               "@type": "Question",
-              "name": "What is the difference between Europull Model EPT and Model EPC-ET?",
+              "name": "What is included in the box with each Europull trolley?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Model EPT designates the light-to-medium capacity units rated at 1 Ton (15ET1) and 2 Ton (15ET2), whereas Model EPC-ET designates the higher-capacity units rated at 3 Ton (15ET3) and 5 Ton (15ET5)."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How do I choose the right motorized trolley capacity and beam compatibility?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Select a trolley Working Load Limit (WLL) equal to or greater than the combined weight of your hoist and maximum lifted load (1T, 2T, 3T, or 5T), verify 415V 3-phase 50Hz site power, and confirm your I-beam or H-beam flange width against the manufacturer datasheet before installation."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Where in Saudi Arabia does Onshore Technical Supplies deliver Europull motorized trolleys?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Onshore Technical Supplies Co. in Dammam supplies Europull 3-Phase Motorized Trolleys with B2B fulfillment across Dammam, Jubail, Al Khobar, Ras Tanura, Riyadh, Jeddah, and industrial hubs throughout Saudi Arabia."
+                "text": "Each unit is supplied with a remote control and control cable for motorized beam travel on 415V 3-phase 50Hz power."
               }
             }
           ]
@@ -246,7 +173,6 @@
             background-color: #fcfdfe;
         }
 
-        /* AEO / GEO Direct Answer Summary Box */
         .aeo-answer-box {
             background: linear-gradient(135deg, #f0f7ff 0%, #f8fafc 100%);
             border: 1px solid #bfdbfe;
@@ -292,7 +218,6 @@
             margin-bottom: 22px;
         }
 
-        /* Model Cards Grid */
         .models-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
@@ -411,7 +336,6 @@
             background: #f0f9ff;
         }
 
-        /* Engineering & Selection Cards */
         .guide-card {
             background: #fff;
             border: 1px solid #e2e8f0;
@@ -565,13 +489,13 @@
                     <div class="pd-gallery">
                         <div class="pd-main-img" id="main-image-display">
                             <img src="/assets/img/products/europull-motorized-trolley.jpg"
-                                alt="Europull 3-Phase Motorized Trolley 1T to 5T (Models EPT and EPC-ET) with pendant remote and control cable"
+                                alt="Europull 3-Phase Motorized Trolley 1T to 5T with pendant remote and control cable"
                                 class="img-fluid">
                         </div>
                         <div class="pd-thumbs" id="thumbnail-grid">
                             <div class="thumb_item active">
                                 <img src="/assets/img/products/europull-motorized-trolley.jpg"
-                                    alt="Europull 3-Phase Motorized Trolley main assembly view">
+                                    alt="Europull 3-phase motorized beam trolley view">
                             </div>
                         </div>
                     </div>
@@ -581,20 +505,20 @@
                         <div class="pd-brand-badge" id="spec-brand">Europull</div>
                         <h1 class="pd-name" id="spec-title">Europull 3-Phase Motorized Trolley (1T – 5T)</h1>
                         <p class="text-muted" id="spec-subtitle" style="margin-bottom: 14px;">
-                            Category: Chain Blocks, Hoists &amp; Trolleys &bull; Power: 415V / 3-Phase / 50Hz &bull; 4 Models: 15ET1, 15ET2, 15ET3, 15ET5
+                            3-Phase Motorized Beam Trolley for Chain Blocks &amp; Electric Hoists &bull; 415V / 3Ph / 50Hz
                         </p>
 
-                        <!-- AEO / GEO Direct Entity Answer Block -->
-                        <div class="aeo-answer-box" role="region" aria-label="Product Summary">
-                            <span class="aeo-label">Quick Technical Summary</span>
+                        <!-- AEO / GEO Direct Answer Summary -->
+                        <div class="aeo-answer-box" role="region" aria-label="Quick Buyer Answer">
+                            <span class="aeo-label">What Buyers Look For</span>
                             <p>
-                                The <strong>Europull 3-Phase Motorized Trolley (1T – 5T)</strong> is a powered beam-travel trolley designed to traverse manual chain blocks and electric hoists along overhead I-beams. Rated at <strong>415V / 3-Phase / 50Hz</strong> with a pendant remote and control cable, it is supplied in Saudi Arabia by <strong>Onshore Technical Supplies Co.</strong> across four SKUs: <strong>1 Ton (15ET1)</strong> and <strong>2 Ton (15ET2)</strong> under <strong>Model EPT</strong>, and <strong>3 Ton (15ET3)</strong> and <strong>5 Ton (15ET5)</strong> under <strong>Model EPC-ET</strong>.
+                                Need a powered trolley to move a hoist or chain block along an overhead beam? This <strong>Europull 3-Phase Motorized Trolley</strong> series runs on <strong>415V / 3-Phase / 50Hz</strong> with a remote and control cable, covering <strong>1 ton (15ET1)</strong>, <strong>2 ton (15ET2)</strong>, <strong>3 ton (15ET3)</strong>, and <strong>5 ton (15ET5)</strong> across Models <strong>EPT</strong> and <strong>EPC-ET</strong> in Saudi Arabia.
                             </p>
                         </div>
 
                         <div class="pd-cta-group" style="margin-top: 15px;">
                             <a href="#all-models-section" class="pd-cta-primary">
-                                SELECT MODEL &amp; QUOTE / اختر الموديل <i class="ri-arrow-down-line"></i>
+                                SEE ALL 4 MODELS (1T–5T) / عرض الموديلات <i class="ri-arrow-down-line"></i>
                             </a>
                             <a href="#specs-matrix-section" class="pd-cta-secondary">
                                 COMPARE SPECS / مقارنة المواصفات <i class="ri-table-line"></i>
@@ -602,7 +526,7 @@
                         </div>
                         <div class="pd-cta-hint" style="margin-bottom: 24px;">
                             <i class="ri-information-line"></i>
-                            <span>Browse the 4 individual capacity models below (1T, 2T, 3T, 5T) to add specific SKUs to your quote basket or submit an instant RFQ.<br><small style="opacity: 0.85;">تصفح الموديلات الأربعة أدناه (1 طن، 2 طن، 3 طن، 5 طن) لإضافة الرموز المطلوبة إلى سلة عروض الأسعار.</small></span>
+                            <span>Pick your required tonnage below (1T, 2T, 3T, or 5T) to add that SKU to your quote cart or request pricing.<br><small style="opacity: 0.85;">اختر الحمولة المطلوبة أدناه (1 طن، 2 طن، 3 طن، أو 5 طن) لإضافة الرمز إلى سلة عروض الأسعار أو طلب التسعير.</small></span>
                         </div>
 
                         <div class="pd-status-row" style="flex-wrap: wrap; gap: 8px;">
@@ -625,27 +549,27 @@
                                     <td>Europull</td>
                                 </tr>
                                 <tr>
-                                    <th>Product Range Category</th>
+                                    <th>Product Range</th>
                                     <td><a href="/product-range/chain-blocks-hoists-trolleys/" style="color: #0177c6; font-weight: 600;">Chain Blocks, Hoists &amp; Trolleys</a></td>
                                 </tr>
                                 <tr>
-                                    <th>Available Capacities (WLL)</th>
-                                    <td>1 Ton (1T), 2 Ton (2T), 3 Ton (3T), 5 Ton (5T)</td>
+                                    <th>Capacities Available</th>
+                                    <td>1 Ton, 2 Ton, 3 Ton, 5 Ton</td>
                                 </tr>
                                 <tr>
-                                    <th>Model Designations</th>
-                                    <td>EPT (1T &amp; 2T) &bull; EPC-ET (3T &amp; 5T)</td>
+                                    <th>Models</th>
+                                    <td>EPT (1T–2T) &bull; EPC-ET (3T–5T)</td>
                                 </tr>
                                 <tr>
-                                    <th>Electrical Supply</th>
+                                    <th>Power Supply</th>
                                     <td>415V / 3-Phase / 50Hz</td>
                                 </tr>
                                 <tr>
-                                    <th>Standard Accessories</th>
-                                    <td>Pendant Remote &amp; Control Cable Included</td>
+                                    <th>Included Controls</th>
+                                    <td>Remote &amp; Control Cable</td>
                                 </tr>
                                 <tr>
-                                    <th>ERP SKU Codes</th>
+                                    <th>Part / SKU Codes</th>
                                     <td>15ET1, 15ET2, 15ET3, 15ET5</td>
                                 </tr>
                             </tbody>
@@ -655,9 +579,9 @@
 
                 <!-- 2. ALL 4 MODELS LISTED BELOW THE MAIN PRODUCT -->
                 <section class="section-block" id="all-models-section" aria-labelledby="all-models-heading">
-                    <h2 class="section-heading" id="all-models-heading">All Models in the Europull 3-Phase Motorized Trolley Range (1T – 5T)</h2>
+                    <h2 class="section-heading" id="all-models-heading">Available Models &amp; SKUs Below (1T, 2T, 3T &amp; 5T)</h2>
                     <p class="section-sublead">
-                        Every model below corresponds to an exact ERP catalog SKU supplied by Onshore Technical Supplies in Saudi Arabia.
+                        Select the exact capacity and ERP part code you need for your hoist or overhead beam setup.
                     </p>
 
                     <div class="models-grid">
@@ -665,18 +589,18 @@
                         <article class="model-detail-card" id="sku-15et1">
                             <div>
                                 <span class="model-sku-pill">SKU: 15ET1 &bull; 1 TON</span>
-                                <h3>1 Ton Motorized Trolley — Model EPT</h3>
+                                <h3>1 Ton Motorized Trolley (Model EPT)</h3>
                                 <div class="erp-raw-box">
                                     EUROPULL MOTORIZED TROLLEY, MODEL - EPT W/REMOTE AND CONTROL CABLE, 1TON, 415V/3PHASE/50HZ - 15ET1
                                 </div>
                                 <table class="model-kv-table">
                                     <tbody>
                                         <tr><th>Brand</th><td>Europull</td></tr>
-                                        <tr><th>Rated Capacity</th><td>1 Ton (1T)</td></tr>
+                                        <tr><th>Capacity</th><td>1 Ton (1T)</td></tr>
                                         <tr><th>Model</th><td>EPT</td></tr>
-                                        <tr><th>Power Rating</th><td>415V / 3-Phase / 50Hz</td></tr>
+                                        <tr><th>Power</th><td>415V / 3-Phase / 50Hz</td></tr>
                                         <tr><th>Controls</th><td>Remote &amp; Control Cable</td></tr>
-                                        <tr><th>ERP SKU</th><td>15ET1</td></tr>
+                                        <tr><th>SKU</th><td>15ET1</td></tr>
                                     </tbody>
                                 </table>
                             </div>
@@ -696,18 +620,18 @@
                         <article class="model-detail-card" id="sku-15et2">
                             <div>
                                 <span class="model-sku-pill">SKU: 15ET2 &bull; 2 TON</span>
-                                <h3>2 Ton Motorized Trolley — Model EPT</h3>
+                                <h3>2 Ton Motorized Trolley (Model EPT)</h3>
                                 <div class="erp-raw-box">
                                     EUROPULL MOTORIZED TROLLEY, MODEL - EPT W/REMOTE AND CONTROL CABLE, 2 TON, 415V/3PHASE/50HZ - 15ET2
                                 </div>
                                 <table class="model-kv-table">
                                     <tbody>
                                         <tr><th>Brand</th><td>Europull</td></tr>
-                                        <tr><th>Rated Capacity</th><td>2 Ton (2T)</td></tr>
+                                        <tr><th>Capacity</th><td>2 Ton (2T)</td></tr>
                                         <tr><th>Model</th><td>EPT</td></tr>
-                                        <tr><th>Power Rating</th><td>415V / 3-Phase / 50Hz</td></tr>
+                                        <tr><th>Power</th><td>415V / 3-Phase / 50Hz</td></tr>
                                         <tr><th>Controls</th><td>Remote &amp; Control Cable</td></tr>
-                                        <tr><th>ERP SKU</th><td>15ET2</td></tr>
+                                        <tr><th>SKU</th><td>15ET2</td></tr>
                                     </tbody>
                                 </table>
                             </div>
@@ -727,18 +651,18 @@
                         <article class="model-detail-card" id="sku-15et3">
                             <div>
                                 <span class="model-sku-pill">SKU: 15ET3 &bull; 3 TON</span>
-                                <h3>3 Ton Motorized Trolley — Model EPC-ET</h3>
+                                <h3>3 Ton Motorized Trolley (Model EPC-ET)</h3>
                                 <div class="erp-raw-box">
                                     EUROPULL MOTORIZED TROLLEY, MODEL - EPC-ET W/REMOTE AND CONTROL CABLE, 3TON, 415V/3PHASE/50HZ - 15ET3
                                 </div>
                                 <table class="model-kv-table">
                                     <tbody>
                                         <tr><th>Brand</th><td>Europull</td></tr>
-                                        <tr><th>Rated Capacity</th><td>3 Ton (3T)</td></tr>
+                                        <tr><th>Capacity</th><td>3 Ton (3T)</td></tr>
                                         <tr><th>Model</th><td>EPC-ET</td></tr>
-                                        <tr><th>Power Rating</th><td>415V / 3-Phase / 50Hz</td></tr>
+                                        <tr><th>Power</th><td>415V / 3-Phase / 50Hz</td></tr>
                                         <tr><th>Controls</th><td>Remote &amp; Control Cable</td></tr>
-                                        <tr><th>ERP SKU</th><td>15ET3</td></tr>
+                                        <tr><th>SKU</th><td>15ET3</td></tr>
                                     </tbody>
                                 </table>
                             </div>
@@ -758,18 +682,18 @@
                         <article class="model-detail-card" id="sku-15et5">
                             <div>
                                 <span class="model-sku-pill">SKU: 15ET5 &bull; 5 TON</span>
-                                <h3>5 Ton Motorized Trolley — Model EPC-ET</h3>
+                                <h3>5 Ton Motorized Trolley (Model EPC-ET)</h3>
                                 <div class="erp-raw-box">
                                     EUROPULL MOTORIZED TROLLEY, MODEL - EPC-ET W/REMOTE AND CONTROL CABLE, 5TON, 415V/3PHASE/50HZ -15ET5
                                 </div>
                                 <table class="model-kv-table">
                                     <tbody>
                                         <tr><th>Brand</th><td>Europull</td></tr>
-                                        <tr><th>Rated Capacity</th><td>5 Ton (5T)</td></tr>
+                                        <tr><th>Capacity</th><td>5 Ton (5T)</td></tr>
                                         <tr><th>Model</th><td>EPC-ET</td></tr>
-                                        <tr><th>Power Rating</th><td>415V / 3-Phase / 50Hz</td></tr>
+                                        <tr><th>Power</th><td>415V / 3-Phase / 50Hz</td></tr>
                                         <tr><th>Controls</th><td>Remote &amp; Control Cable</td></tr>
-                                        <tr><th>ERP SKU</th><td>15ET5</td></tr>
+                                        <tr><th>SKU</th><td>15ET5</td></tr>
                                     </tbody>
                                 </table>
                             </div>
@@ -787,18 +711,18 @@
                     </div>
                 </section>
 
-                <!-- 3. FULL SPECIFICATION COMPARISON MATRIX -->
+                <!-- 3. SIDE-BY-SIDE SPECIFICATION TABLE -->
                 <section class="section-block" id="specs-matrix-section" aria-labelledby="specs-matrix-heading">
-                    <h2 class="section-heading" id="specs-matrix-heading">Technical Specification Comparison Table (1T – 5T)</h2>
+                    <h2 class="section-heading" id="specs-matrix-heading">Technical Specification Comparison (1T – 5T)</h2>
                     <p class="section-sublead">
-                        Structured comparison across all four Europull 3-Phase Motorized Trolley SKUs for engineering review and procurement.
+                        Compare capacities, model codes, electrical ratings, and SKU numbers across the full range.
                     </p>
 
                     <div class="table-responsive bg-white border rounded-3 p-3">
                         <table class="table table-bordered align-middle mb-0">
                             <thead class="table-light">
                                 <tr>
-                                    <th>Parameter</th>
+                                    <th>Specification</th>
                                     <th>1 Ton (15ET1)</th>
                                     <th>2 Ton (15ET2)</th>
                                     <th>3 Ton (15ET3)</th>
@@ -814,96 +738,89 @@
                                     <td>Europull</td>
                                 </tr>
                                 <tr>
-                                    <td><strong>ERP SKU Code</strong></td>
+                                    <td><strong>SKU</strong></td>
                                     <td><code>15ET1</code></td>
                                     <td><code>15ET2</code></td>
                                     <td><code>15ET3</code></td>
                                     <td><code>15ET5</code></td>
                                 </tr>
                                 <tr>
-                                    <td><strong>Model Series</strong></td>
+                                    <td><strong>Model</strong></td>
                                     <td>EPT</td>
                                     <td>EPT</td>
                                     <td>EPC-ET</td>
                                     <td>EPC-ET</td>
                                 </tr>
                                 <tr>
-                                    <td><strong>Working Load Limit (WLL)</strong></td>
+                                    <td><strong>Capacity</strong></td>
                                     <td>1 Ton</td>
                                     <td>2 Ton</td>
                                     <td>3 Ton</td>
                                     <td>5 Ton</td>
                                 </tr>
                                 <tr>
-                                    <td><strong>Supply Voltage &amp; Phase</strong></td>
+                                    <td><strong>Power Supply</strong></td>
                                     <td>415V / 3-Phase / 50Hz</td>
                                     <td>415V / 3-Phase / 50Hz</td>
                                     <td>415V / 3-Phase / 50Hz</td>
                                     <td>415V / 3-Phase / 50Hz</td>
                                 </tr>
                                 <tr>
-                                    <td><strong>Control Interface</strong></td>
-                                    <td>Pendant Remote &amp; Control Cable</td>
-                                    <td>Pendant Remote &amp; Control Cable</td>
-                                    <td>Pendant Remote &amp; Control Cable</td>
-                                    <td>Pendant Remote &amp; Control Cable</td>
+                                    <td><strong>Included Controls</strong></td>
+                                    <td>Remote &amp; Control Cable</td>
+                                    <td>Remote &amp; Control Cable</td>
+                                    <td>Remote &amp; Control Cable</td>
+                                    <td>Remote &amp; Control Cable</td>
                                 </tr>
                                 <tr>
-                                    <td><strong>Compatible Hoist Type</strong></td>
-                                    <td>Chain Blocks &amp; Electric Hoists</td>
-                                    <td>Chain Blocks &amp; Electric Hoists</td>
-                                    <td>Chain Blocks &amp; Electric Hoists</td>
-                                    <td>Chain Blocks &amp; Electric Hoists</td>
-                                </tr>
-                                <tr>
-                                    <td><strong>I-Beam Flange Width / Travel Speed</strong></td>
-                                    <td>Verify via Datasheet / MTC</td>
-                                    <td>Verify via Datasheet / MTC</td>
-                                    <td>Verify via Datasheet / MTC</td>
-                                    <td>Verify via Datasheet / MTC</td>
+                                    <td><strong>Beam Flange / Speed</strong></td>
+                                    <td>Confirm per Datasheet / MTC</td>
+                                    <td>Confirm per Datasheet / MTC</td>
+                                    <td>Confirm per Datasheet / MTC</td>
+                                    <td>Confirm per Datasheet / MTC</td>
                                 </tr>
                             </tbody>
                         </table>
                     </div>
                 </section>
 
-                <!-- 4. ENGINEERING SELECTION GUIDE & APPLICATIONS (AEO / GEO / AIO) -->
+                <!-- 4. PRACTICAL SELECTION NOTES -->
                 <section class="section-block" id="selection-guide-section" aria-labelledby="selection-guide-heading">
-                    <h2 class="section-heading" id="selection-guide-heading">How to Select the Right Europull Motorized Trolley</h2>
+                    <h2 class="section-heading" id="selection-guide-heading">Practical Checks Before Ordering a Motorized Trolley</h2>
                     <p class="section-sublead">
-                        Key engineering checks before ordering a 1T, 2T, 3T, or 5T 3-phase motorized trolley for Saudi industrial facilities.
+                        Quick site checks for buyers and maintenance teams ordering electric trolleys in Saudi Arabia.
                     </p>
 
                     <div class="row g-4">
                         <div class="col-md-4">
                             <div class="guide-card">
-                                <h3>1. Load Capacity &amp; Model Match</h3>
+                                <h3>Tonnage &amp; Hoist Load</h3>
                                 <ul>
-                                    <li><strong>1T (15ET1) &amp; 2T (15ET2) — Model EPT:</strong> Typically selected for light-to-medium workshop bays, maintenance gantries, and warehouse monorails.</li>
-                                    <li><strong>3T (15ET3) &amp; 5T (15ET5) — Model EPC-ET:</strong> Suited for heavier fabrication bays, assembly lines, and higher-tonnage hoist setups.</li>
-                                    <li>Ensure total suspended load (hoist self-weight + maximum payload) stays within the trolley's rated WLL.</li>
+                                    <li>Add the hoist or chain block weight to your maximum load before picking 1T, 2T, 3T, or 5T.</li>
+                                    <li><strong>Model EPT</strong> covers 1T (<code>15ET1</code>) and 2T (<code>15ET2</code>).</li>
+                                    <li><strong>Model EPC-ET</strong> covers 3T (<code>15ET3</code>) and 5T (<code>15ET5</code>).</li>
                                 </ul>
                             </div>
                         </div>
 
                         <div class="col-md-4">
                             <div class="guide-card">
-                                <h3>2. Electrical &amp; Control Compatibility</h3>
+                                <h3>Power &amp; Pendant Controls</h3>
                                 <ul>
-                                    <li><strong>Site Power:</strong> Confirm <strong>415V, 3-Phase, 50Hz</strong> supply at the runway festoon or busbar feed.</li>
-                                    <li><strong>Included Controls:</strong> Each model comes with a pendant remote and control cable for powered horizontal traverse.</li>
-                                    <li>Verify cable drop length against your beam height above the operating floor.</li>
+                                    <li>Verify a <strong>415V / 3-Phase / 50Hz</strong> feed is available along the runway.</li>
+                                    <li>Each unit ships with a remote and control cable for powered horizontal movement.</li>
+                                    <li>Check cable length against beam height so operators can control travel safely.</li>
                                 </ul>
                             </div>
                         </div>
 
                         <div class="col-md-4">
                             <div class="guide-card">
-                                <h3>3. Beam Flange &amp; Track Clearance</h3>
+                                <h3>Beam Fit &amp; Delivery</h3>
                                 <ul>
-                                    <li>Measure the I-beam or H-beam flange width and thickness before installation.</li>
-                                    <li>Check minimum turning radius if the trolley will traverse curved monorail sections.</li>
-                                    <li>Request the dimensional drawing and test certificates from Onshore Technical Supplies prior to commissioning.</li>
+                                    <li>Measure beam flange width and thickness before fitting any trolley.</li>
+                                    <li>Ask our team for datasheet dimensions if installing on curved or custom beams.</li>
+                                    <li>Dispatched across Dammam, Jubail, Al Khobar, Ras Tanura, Riyadh, and Jeddah.</li>
                                 </ul>
                             </div>
                         </div>
@@ -928,62 +845,58 @@
                             </ul>
 
                             <div class="tab-content spec_tab_content" id="specTabsContent">
-                                <!-- Commercial Info Pane -->
                                 <div class="tab-pane fade show active" id="commercial-pane" role="tabpanel">
                                     <div id="spec-desc-en">
-                                        <p>The <strong>Europull 3-Phase Motorized Trolley (1T – 5T)</strong> enables powered horizontal movement of manual chain blocks and electric hoists along overhead structural beams. By replacing manual push or geared hand-chain travel with motorized traverse, operators gain controlled positioning across industrial workshops, steel fabrication plants, warehouses, and maintenance bays.</p>
-                                        <p>Supplied in Saudi Arabia by <strong>Onshore Technical Supplies Co.</strong>, the range spans <strong>1 Ton (15ET1)</strong>, <strong>2 Ton (15ET2)</strong>, <strong>3 Ton (15ET3)</strong>, and <strong>5 Ton (15ET5)</strong>, all operating on <strong>415V / 3-Phase / 50Hz</strong> with a pendant remote and control cable.</p>
+                                        <p>A 3-phase motorized trolley lets operators move an overhead hoist or chain block smoothly along an I-beam without pulling a hand chain or pushing heavy loads by hand. Supplied in Saudi Arabia by <strong>Onshore Technical Supplies Co.</strong>, this <strong>Europull</strong> range covers <strong>1T (15ET1)</strong>, <strong>2T (15ET2)</strong>, <strong>3T (15ET3)</strong>, and <strong>5T (15ET5)</strong> on <strong>415V / 3-Phase / 50Hz</strong> with a remote and control cable.</p>
                                     </div>
                                     <div class="arabic_content mt-4" id="spec-desc-ar-wrapper">
                                         <div class="text-end" dir="rtl">
                                             <h5 style="font-family: inherit; font-weight: 700; margin-bottom: 15px;">
                                                 الوصف التجاري</h5>
                                             <div id="spec-desc-ar">
-                                                <p>توفر عربة الرفع الكهربائية ثلاثية الطور من <strong>يوروبول (Europull)</strong> بسعات من <strong>1 طن إلى 5 طن</strong> حركة أفقية آلية لرافعات السلاسل والرافعات الكهربائية على الجسور الفولاذية في المصانع والورش والمستودعات. تتوفر في المملكة العربية السعودية عبر <strong>شركة أونشور للتوريدات الفنية</strong> بأربعة موديلات (15ET1، 15ET2، 15ET3، 15ET5) تعمل بجهد 415 فولت / 3 فاز / 50 هرتز مع وحدة تحكم وكابل تحكم.</p>
+                                                <p>توفر عربة الرفع الكهربائية ثلاثية الطور من <strong>يوروبول (Europull)</strong> بسعات 1 طن و2 طن و3 طن و5 طن حركة أفقية آلية للرافعات على الجسور الفولاذية في المصانع والورش والمستودعات في المملكة العربية السعودية، بتشغيل 415 فولت / 3 فاز / 50 هرتز مع ريموت وكابل تحكم.</p>
                                             </div>
                                         </div>
                                     </div>
                                 </div>
 
-                                <!-- Detailed Specs Pane -->
                                 <div class="tab-pane fade" id="detailed-pane" role="tabpanel">
                                     <div id="spec-detailed-en">
-                                        <h3 class="h6 fw-bold mb-2">ERP Catalog Line Items</h3>
                                         <ul>
                                             <li><strong>1 Ton (SKU 15ET1):</strong> EUROPULL MOTORIZED TROLLEY, MODEL - EPT W/REMOTE AND CONTROL CABLE, 1TON, 415V/3PHASE/50HZ - 15ET1</li>
                                             <li><strong>2 Ton (SKU 15ET2):</strong> EUROPULL MOTORIZED TROLLEY, MODEL - EPT W/REMOTE AND CONTROL CABLE, 2 TON, 415V/3PHASE/50HZ - 15ET2</li>
                                             <li><strong>3 Ton (SKU 15ET3):</strong> EUROPULL MOTORIZED TROLLEY, MODEL - EPC-ET W/REMOTE AND CONTROL CABLE, 3TON, 415V/3PHASE/50HZ - 15ET3</li>
                                             <li><strong>5 Ton (SKU 15ET5):</strong> EUROPULL MOTORIZED TROLLEY, MODEL - EPC-ET W/REMOTE AND CONTROL CABLE, 5TON, 415V/3PHASE/50HZ -15ET5</li>
                                         </ul>
-                                        <p class="small text-muted mb-0">For exact flange-width adjustment ranges, wheel diameter, traverse speed (m/min), and motor kW ratings per model, request the manufacturer technical datasheet from our engineering desk.</p>
+                                        <p class="small text-muted mb-0">Confirm beam flange width, traverse speed, and test certificate details with our technical team when requesting a quote.</p>
                                     </div>
                                     <div class="arabic_content mt-4" id="spec-detailed-ar-wrapper">
                                         <div class="text-end" dir="rtl">
                                             <h5 style="font-family: inherit; font-weight: 700; margin-bottom: 15px;">
                                                 المواصفات التفصيلية</h5>
                                             <div id="spec-detailed-ar">
-                                                <p>تشمل السلسلة طراز <strong>EPT</strong> لسعات 1 طن (15ET1) و2 طن (15ET2)، وطراز <strong>EPC-ET</strong> لسعات 3 طن (15ET3) و5 طن (15ET5)، بقدرة تشغيل 415 فولت / 3 فاز / 50 هرتز ومزودة بريموت وكابل تحكم.</p>
+                                                <p>الموديلات والرموز المتوفرة: 15ET1 (1 طن - EPT)، 15ET2 (2 طن - EPT)، 15ET3 (3 طن - EPC-ET)، 15ET5 (5 طن - EPC-ET) بقدرة 415 فولت / 3 فاز / 50 هرتز مع ريموت وكابل تحكم.</p>
                                             </div>
                                         </div>
                                     </div>
                                 </div>
                             </div>
 
-                            <!-- AEO / FAQ Section -->
+                            <!-- FAQ Section -->
                             <div id="spec-faq-section" style="margin-top: 40px; padding-top: 30px; border-top: 1px solid #eee;">
-                                <h2 style="font-weight: 700; margin-bottom: 20px; font-size: 22px;">Frequently Asked Questions <span dir="rtl" style="font-size: 16px; color: #666; margin-left: 8px;">| الأسئلة الشائعة</span></h2>
+                                <h2 style="font-weight: 700; margin-bottom: 20px; font-size: 22px;">Common Buyer Questions <span dir="rtl" style="font-size: 16px; color: #666; margin-left: 8px;">| الأسئلة الشائعة</span></h2>
                                 <div class="accordion custom-accordion" id="faqAccordion">
                                     <div class="accordion-item">
                                         <h3 class="accordion-header" id="faqOneHeading">
                                             <button class="accordion-button" type="button" data-bs-toggle="collapse"
                                                 data-bs-target="#faqOne" aria-expanded="true" aria-controls="faqOne">
-                                                What models and capacities are included in the Europull 3-Phase Motorized Trolley (1T – 5T) range?
+                                                How do I pick between a 1T, 2T, 3T, or 5T motorized trolley?
                                             </button>
                                         </h3>
                                         <div id="faqOne" class="accordion-collapse collapse show" aria-labelledby="faqOneHeading"
                                             data-bs-parent="#faqAccordion">
                                             <div class="accordion-body">
-                                                The range covers four capacities across two model designations: <strong>1 Ton</strong> (Model EPT, SKU <code>15ET1</code>), <strong>2 Ton</strong> (Model EPT, SKU <code>15ET2</code>), <strong>3 Ton</strong> (Model EPC-ET, SKU <code>15ET3</code>), and <strong>5 Ton</strong> (Model EPC-ET, SKU <code>15ET5</code>).
+                                                Match the trolley capacity to the combined weight of your hoist or chain block plus the heaviest load you lift along the beam. This range offers <strong>1T (15ET1)</strong> and <strong>2T (15ET2)</strong> in Model EPT, and <strong>3T (15ET3)</strong> and <strong>5T (15ET5)</strong> in Model EPC-ET.
                                             </div>
                                         </div>
                                     </div>
@@ -992,13 +905,13 @@
                                         <h3 class="accordion-header" id="faqTwoHeading">
                                             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                                                 data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">
-                                                What electrical power supply and controls come with Europull motorized trolleys?
+                                                Does this electric trolley run on standard 415V 3-phase power in Saudi Arabia?
                                             </button>
                                         </h3>
                                         <div id="faqTwo" class="accordion-collapse collapse" aria-labelledby="faqTwoHeading"
                                             data-bs-parent="#faqAccordion">
                                             <div class="accordion-body">
-                                                All four models (<code>15ET1</code>, <code>15ET2</code>, <code>15ET3</code>, and <code>15ET5</code>) operate on <strong>415V / 3-Phase / 50Hz</strong> power and include a pendant remote and control cable.
+                                                Yes. All four models (<code>15ET1</code>, <code>15ET2</code>, <code>15ET3</code>, and <code>15ET5</code>) operate on <strong>415V / 3-Phase / 50Hz</strong> power and include a pendant remote and control cable.
                                             </div>
                                         </div>
                                     </div>
@@ -1007,28 +920,13 @@
                                         <h3 class="accordion-header" id="faqThreeHeading">
                                             <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                                                 data-bs-target="#faqThree" aria-expanded="false" aria-controls="faqThree">
-                                                What is the difference between Europull Model EPT and Model EPC-ET?
+                                                What is included with each Europull trolley?
                                             </button>
                                         </h3>
                                         <div id="faqThree" class="accordion-collapse collapse" aria-labelledby="faqThreeHeading"
                                             data-bs-parent="#faqAccordion">
                                             <div class="accordion-body">
-                                                <strong>Model EPT</strong> applies to the <strong>1 Ton (15ET1)</strong> and <strong>2 Ton (15ET2)</strong> units, while <strong>Model EPC-ET</strong> applies to the <strong>3 Ton (15ET3)</strong> and <strong>5 Ton (15ET5)</strong> units.
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="accordion-item">
-                                        <h3 class="accordion-header" id="faqFourHeading">
-                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                                data-bs-target="#faqFour" aria-expanded="false" aria-controls="faqFour">
-                                                Where in Saudi Arabia does Onshore Technical Supplies deliver Europull motorized trolleys?
-                                            </button>
-                                        </h3>
-                                        <div id="faqFour" class="accordion-collapse collapse" aria-labelledby="faqFourHeading"
-                                            data-bs-parent="#faqAccordion">
-                                            <div class="accordion-body">
-                                                Based in Dammam, Onshore Technical Supplies Co. delivers across Dammam, Jubail, Al Khobar, Ras Tanura, Riyadh, Jeddah, and industrial sites nationwide in KSA.
+                                                Each unit comes with a remote control and control cable for motorized travel on 415V 3-phase 50Hz power.
                                             </div>
                                         </div>
                                     </div>
@@ -1176,7 +1074,7 @@
             <div class="wa-body">
                 <div class="wa-message">
                     Hi there 👋<br>
-                    How can we help you today with Europull Motorized Trolleys?
+                    How can we help you today with 3-Phase Motorized Trolleys?
                 </div>
             </div>
 
