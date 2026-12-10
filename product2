@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Cookie consent defaults (Google Consent Mode v2): tracking stays off until the visitor accepts -->
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var c=null;try{c=localStorage.getItem('onshore_cookie_consent');}catch(e){}var g=c==='accepted'?'granted':'denied';gtag('consent','default',{ad_storage:g,ad_user_data:g,ad_personalization:g,analytics_storage:g,functionality_storage:'granted',security_storage:'granted',wait_for_update:500});})();</script>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-5XPVJ758');</script>
+    <!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="/assets/img/favicon.png">
+    <link rel="canonical" href="https://www.onshoretechnical.com/product-range/chain-blocks-hoists-trolleys/europull-motorized-trolley/">
+
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/assets/css/header.css?v=2.9">
+    <link rel="stylesheet" href="/assets/css/styles.css?v=2.4">
+    <link rel="stylesheet" href="/assets/css/products-redesign.css?v=3.1">
+    <link rel="stylesheet" href="/assets/css/responsive.css?v=2.4">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <title>Europull 3-Phase Motorized Trolley Models (1T, 2T, 3T, 5T) | Onshore Technical Supplies KSA</title>
+    <meta name="description"
+        content="Compare all Europull 3-Phase Motorized Trolley models on one page: 1T (15ET1), 2T (15ET2), 3T (15ET3), and 5T (15ET5), 415V/3Ph/50Hz with remote &amp; control cable in KSA.">
+    <meta name="keywords"
+        content="Europull motorized trolley models, 15ET1, 15ET2, 15ET3, 15ET5, EPT EPC-ET trolley, 3-phase motorized trolley KSA, Onshore Technical Supplies">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Onshore Technical Supplies">
+    <meta property="og:title" content="Europull 3-Phase Motorized Trolley Models (1T – 5T) | Onshore Technical Supplies">
+    <meta property="og:description"
+        content="All four Europull 3-Phase Motorized Trolley SKUs (15ET1, 15ET2, 15ET3, 15ET5) listed with full ERP titles and specs across Saudi Arabia.">
+    <meta property="og:url" content="https://www.onshoretechnical.com/product-range/chain-blocks-hoists-trolleys/europull-motorized-trolley/">
+    <meta property="og:image" content="https://www.onshoretechnical.com/assets/img/logo.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Europull 3-Phase Motorized Trolley Models (1T – 5T) | Onshore Technical Supplies">
+    <meta name="twitter:description"
+        content="1T, 2T, 3T &amp; 5T Europull 3-phase motorized trolleys (415V/3Ph/50Hz) with remote and control cable in KSA.">
+    <meta name="twitter:image" content="https://www.onshoretechnical.com/assets/img/logo.png">
+
+    <!-- Structured Data: ItemList of All 4 Europull Motorized Trolley Models -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Europull 3-Phase Motorized Trolley Models (1T – 5T)",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Product",
+            "name": "EUROPULL MOTORIZED TROLLEY, MODEL - EPT W/REMOTE AND CONTROL CABLE, 1TON, 415V/3PHASE/50HZ - 15ET1",
+            "sku": "15ET1",
+            "model": "EPT",
+            "brand": { "@type": "Brand", "name": "Europull" },
+            "category": "Chain Blocks, Hoists & Trolleys"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Product",
+            "name": "EUROPULL MOTORIZED TROLLEY, MODEL - EPT W/REMOTE AND CONTROL CABLE, 2 TON, 415V/3PHASE/50HZ - 15ET2",
+            "sku": "15ET2",
+            "model": "EPT",
+            "brand": { "@type": "Brand", "name": "Europull" },
+            "category": "Chain Blocks, Hoists & Trolleys"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "Product",
+            "name": "EUROPULL MOTORIZED TROLLEY, MODEL - EPC-ET W/REMOTE AND CONTROL CABLE, 3TON, 415V/3PHASE/50HZ - 15ET3",
+            "sku": "15ET3",
+            "model": "EPC-ET",
+            "brand": { "@type": "Brand", "name": "Europull" },
+            "category": "Chain Blocks, Hoists & Trolleys"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "Product",
+            "name": "EUROPULL MOTORIZED TROLLEY, MODEL - EPC-ET W/REMOTE AND CONTROL CABLE, 5TON, 415V/3PHASE/50HZ -15ET5",
+            "sku": "15ET5",
+            "model": "EPC-ET",
+            "brand": { "@type": "Brand", "name": "Europull" },
+            "category": "Chain Blocks, Hoists & Trolleys"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        .catalog_section {
+            padding: 70px 0;
+            background-color: #fcfdfe;
+        }
+
+        .catalog_header_box h1 {
+            font-weight: 800;
+            color: #1a1a1a;
+            font-size: 34px;
+            letter-spacing: -0.5px;
+            margin-bottom: 10px;
+        }
+
+        .brand_label {
+            display: inline-block;
+            background: #f0f7ff;
+            color: #0177c6;
+            padding: 6px 16px;
+            font-weight: 700;
+            font-size: 13px;
+            border-radius: 50px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+            border: 1px solid rgba(1, 119, 198, 0.12);
+        }
+
+        .model-card {
+            background: #fff;
+            border: 1px solid #e6ecf2;
+            border-radius: 12px;
+            padding: 24px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.03);
+            transition: all 0.25s ease;
+        }
+
+        .model-card:hover {
+            transform: translateY(-4px);
+            border-color: #0177c6;
+            box-shadow: 0 14px 30px rgba(1, 119, 198, 0.1);
+        }
+
+        .model-img-wrap {
+            background: #f8fafc;
+            border: 1px solid #f1f5f9;
+            border-radius: 8px;
+            height: 210px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            margin-bottom: 18px;
+        }
+
+        .model-img-wrap img {
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .sku-badge {
+            display: inline-block;
+            background: #eff6ff;
+            color: #0177c6;
+            font-weight: 700;
+            font-size: 12px;
+            padding: 4px 10px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+
+        .model-card h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 8px;
+        }
+
+        .erp-title-code {
+            font-size: 12px;
+            color: #475569;
+            background: #f8fafc;
+            border: 1px dashed #cbd5e1;
+            border-radius: 6px;
+            padding: 8px 10px;
+            margin-bottom: 14px;
+            word-break: break-word;
+        }
+
+        .model-specs-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 18px 0;
+            font-size: 13.5px;
+            color: #334155;
+        }
+
+        .model-specs-list li {
+            padding: 6px 0;
+            border-bottom: 1px solid #f1f5f9;
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .model-specs-list li strong {
+            color: #0f172a;
+        }
+
+        .card-actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .btn-quote-sm {
+            background-color: #0177c6;
+            color: #fff;
+            border: 1px solid #0177c6;
+            font-weight: 700;
+            font-size: 12.5px;
+            padding: 9px 14px;
+            border-radius: 6px;
+            flex: 1 1 auto;
+            text-align: center;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .btn-quote-sm:hover {
+            background-color: #015fa1;
+            color: #fff;
+        }
+
+        .btn-cart-sm {
+            background-color: #fff;
+            color: #0177c6;
+            border: 1.5px solid #0177c6;
+            font-weight: 700;
+            font-size: 12.5px;
+            padding: 9px 14px;
+            border-radius: 6px;
+            flex: 1 1 auto;
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .btn-cart-sm:hover {
+            background-color: #f0f9ff;
+        }
+
+        .arabic_content {
+            background: #fafbfc;
+            padding: 24px;
+            border-radius: 10px;
+            margin-top: 25px;
+            border: 1px solid #f1f1f1;
+        }
+    </style>
+
+    <!-- Firebase Initialization -->
+    <script type="module">
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/12.15.0/firebase-app.js";
+      import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.15.0/firebase-analytics.js";
+
+      const firebaseConfig = {
+        apiKey: "AIzaSyAM4XYdn1PiUbeo1oRyjJLlb3vWC7fVXA8",
+        authDomain: "onshore-live.firebaseapp.com",
+        projectId: "onshore-live",
+        storageBucket: "onshore-live.firebasestorage.app",
+        messagingSenderId: "941086058745",
+        appId: "1:941086058745:web:c4885dc345e6290d0e9a28",
+        measurementId: "G-6VJJ3HTR5L"
+      };
+
+      const app = initializeApp(firebaseConfig);
+      const analytics = getAnalytics(app);
+    </script>
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5XPVJ758"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <header>
+        <nav>
+            <div class="wrapper container">
+                <div class="logo">
+                    <a href="/" aria-label="Onshore Technical Supplies Homepage">
+                        <img src="/assets/img/white-logo.png" class="img-fluid logo-img"
+                            alt="Onshore Technical Supplies Logo" width="180" height="42">
+                    </a>
+                </div>
+                <input type="radio" name="slide" id="menu-btn">
+                <input type="radio" name="slide" id="cancel-btn">
+                <label for="cancel-btn" class="nav-backdrop"></label>
+                <ul class="nav-links">
+                    <label for="cancel-btn" class="btn cancel-btn" aria-label="Close Mobile Menu"><i
+                            class="ri-close-line"></i></label>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about.html">About Us</a></li>
+                    <li><a href="/industries.html">Industries</a></li>
+                    <li><a href="/products.html">Products</a></li>
+                    <li><a href="/brands.html">Brands</a></li>
+                    <li><a href="/blog.html">News &amp; Blogs</a></li>
+                    <li><a href="/career.html">Careers</a></li>
+                    <li><a href="/contact.html">Contact Us</a></li>
+                    <li><a href="/login.html" id="nav-login-link" rel="nofollow">Login</a></li>
+                </ul>
+                <div class="nav-right-icons">
+                    <div class="cart-trigger" onclick="QuoteCart.openSidebar()" role="button"
+                        aria-label="Open Quote Basket" tabindex="0">
+                        <i class="ri-shopping-basket-fill"></i>
+                        <span class="quote-basket-count">0</span>
+                    </div>
+                    <div>
+                        <a href="/contact.html" class="main-btn">Contact Now <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+                <label for="menu-btn" class="btn menu-btn" aria-label="Open Mobile Menu"><i
+                        class="ri-menu-line"></i></label>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Banner & Breadcrumbs -->
+        <div class="page_banner">
+            <div class="container">
+                <div class="page_banner_content">
+                    <h2 style="font-family: 'Outfit', sans-serif;">Europull 3-Phase Motorized Trolley — All Models (1T – 5T)</h2>
+                    <nav aria-label="Breadcrumb">
+                        <ul class="breadcrumbs"
+                            style="margin: 0; list-style: none; padding: 0; display: flex; gap: 8px; font-size: 14px; font-family: 'Outfit', sans-serif; flex-wrap: wrap; align-items: center;">
+                            <li class="home"><a href="/" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Home</a></li>
+                            <li style="color: rgba(255,255,255,0.4);">/</li>
+                            <li><a href="/products.html" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Products</a></li>
+                            <li style="color: rgba(255,255,255,0.4);">/</li>
+                            <li><a href="/product-range/chain-blocks-hoists-trolleys/" style="color: #38bdf8; font-weight: 600; text-decoration: none;">Chain Blocks, Hoists &amp; Trolleys</a></li>
+                            <li style="color: rgba(255,255,255,0.4);">/</li>
+                            <li style="color: #ffffff; font-weight: 400;">Europull Motorized Trolley (4 Models)</li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+
+        <section class="catalog_section">
+            <div class="container">
+                <div class="catalog_header_box mb-4">
+                    <span class="brand_label">Europull &bull; Chain Blocks, Hoists &amp; Trolleys</span>
+                    <h1>Europull 3-Phase Motorized Trolley (1T – 5T) — All 4 Models</h1>
+                    <p class="text-muted mb-3">
+                        All four ERP configurations on one page: <strong>1 Ton (15ET1)</strong>, <strong>2 Ton (15ET2)</strong>, <strong>3 Ton (15ET3)</strong>, and <strong>5 Ton (15ET5)</strong>, operating on <strong>415V / 3-Phase / 50Hz</strong> with pendant remote and control cable.
+                    </p>
+                    <div class="pd-status-row" style="flex-wrap: wrap; gap: 8px;">
+                        <span class="pd-cert-tag"><i class="ri-shield-check-line"></i> Certified B2B Supply</span>
+                        <span class="pd-cert-tag" style="background: #eff6ff; color: #1e40af; border-color: #bfdbfe;"><i class="ri-truck-line"></i> Fast Shipping KSA</span>
+                        <span class="pd-cert-tag" style="background: #f8fafc; color: #475569; border-color: #e2e8f0; font-size: 12px;"><i class="ri-map-pin-line"></i> Dammam الدمام</span>
+                        <span class="pd-cert-tag" style="background: #f8fafc; color: #475569; border-color: #e2e8f0; font-size: 12px;"><i class="ri-map-pin-line"></i> Jubail الجبيل</span>
+                        <span class="pd-cert-tag" style="background: #f8fafc; color: #475569; border-color: #e2e8f0; font-size: 12px;"><i class="ri-map-pin-line"></i> Al Khobar الخبر</span>
+                        <span class="pd-cert-tag" style="background: #f8fafc; color: #475569; border-color: #e2e8f0; font-size: 12px;"><i class="ri-map-pin-line"></i> Ras Tanura رأس تنورة</span>
+                        <span class="pd-cert-tag" style="background: #f8fafc; color: #475569; border-color: #e2e8f0; font-size: 12px;"><i class="ri-map-pin-line"></i> Riyadh الرياض</span>
+                        <span class="pd-cert-tag" style="background: #f8fafc; color: #475569; border-color: #e2e8f0; font-size: 12px;"><i class="ri-map-pin-line"></i> Jeddah جدة</span>
+                    </div>
+                </div>
+
+                <!-- All 4 Models Grid -->
+                <div class="row g-4 mb-5">
+                    <!-- Model 1: 1 Ton (15ET1) -->
+                    <div class="col-md-6 col-xl-3">
+                        <article class="model-card" id="model-15et1">
+                            <div>
+                                <div class="model-img-wrap">
+                                    <img src="/assets/img/products/europull-motorized-trolley.jpg"
+                                        alt="Europull Motorized Trolley 1 Ton Model EPT SKU 15ET1">
+                                </div>
+                                <span class="sku-badge">SKU: 15ET1 &bull; 1 TON</span>
+                                <h2>1 Ton Motorized Trolley (EPT)</h2>
+                                <div class="erp-title-code">
+                                    EUROPULL MOTORIZED TROLLEY, MODEL - EPT W/REMOTE AND CONTROL CABLE, 1TON, 415V/3PHASE/50HZ - 15ET1
+                                </div>
+                                <ul class="model-specs-list">
+                                    <li><span>Capacity</span><strong>1 Ton (1T)</strong></li>
+                                    <li><span>Model</span><strong>EPT</strong></li>
+                                    <li><span>Power</span><strong>415V / 3Ph / 50Hz</strong></li>
+                                    <li><span>Includes</span><strong>Remote &amp; Control Cable</strong></li>
+                                </ul>
+                            </div>
+                            <div class="card-actions">
+                                <button type="button" class="btn-quote-sm" data-sku="15ET1"
+                                    data-title="EUROPULL MOTORIZED TROLLEY, MODEL - EPT W/REMOTE AND CONTROL CABLE, 1TON, 415V/3PHASE/50HZ - 15ET1">
+                                    Request Quote
+                                </button>
+                                <button type="button" class="btn-cart-sm" data-sku="15ET1"
+                                    data-title="EUROPULL MOTORIZED TROLLEY, MODEL - EPT W/REMOTE AND CONTROL CABLE, 1TON, 415V/3PHASE/50HZ - 15ET1">
+                                    + Quote Cart
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Model 2: 2 Ton (15ET2) -->
+                    <div class="col-md-6 col-xl-3">
+                        <article class="model-card" id="model-15et2">
+                            <div>
+                                <div class="model-img-wrap">
+                                    <img src="/assets/img/products/europull-motorized-trolley.jpg"
+                                        alt="Europull Motorized Trolley 2 Ton Model EPT SKU 15ET2">
+                                </div>
+                                <span class="sku-badge">SKU: 15ET2 &bull; 2 TON</span>
+                                <h2>2 Ton Motorized Trolley (EPT)</h2>
+                                <div class="erp-title-code">
+                                    EUROPULL MOTORIZED TROLLEY, MODEL - EPT W/REMOTE AND CONTROL CABLE, 2 TON, 415V/3PHASE/50HZ - 15ET2
+                                </div>
+                                <ul class="model-specs-list">
+                                    <li><span>Capacity</span><strong>2 Ton (2T)</strong></li>
+                                    <li><span>Model</span><strong>EPT</strong></li>
+                                    <li><span>Power</span><strong>415V / 3Ph / 50Hz</strong></li>
+                                    <li><span>Includes</span><strong>Remote &amp; Control Cable</strong></li>
+                                </ul>
+                            </div>
+                            <div class="card-actions">
+                                <button type="button" class="btn-quote-sm" data-sku="15ET2"
+                                    data-title="EUROPULL MOTORIZED TROLLEY, MODEL - EPT W/REMOTE AND CONTROL CABLE, 2 TON, 415V/3PHASE/50HZ - 15ET2">
+                                    Request Quote
+                                </button>
+                                <button type="button" class="btn-cart-sm" data-sku="15ET2"
+                                    data-title="EUROPULL MOTORIZED TROLLEY, MODEL - EPT W/REMOTE AND CONTROL CABLE, 2 TON, 415V/3PHASE/50HZ - 15ET2">
+                                    + Quote Cart
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Model 3: 3 Ton (15ET3) -->
+                    <div class="col-md-6 col-xl-3">
+                        <article class="model-card" id="model-15et3">
+                            <div>
+                                <div class="model-img-wrap">
+                                    <img src="/assets/img/products/europull-motorized-trolley.jpg"
+                                        alt="Europull Motorized Trolley 3 Ton Model EPC-ET SKU 15ET3">
+                                </div>
+                                <span class="sku-badge">SKU: 15ET3 &bull; 3 TON</span>
+                                <h2>3 Ton Motorized Trolley (EPC-ET)</h2>
+                                <div class="erp-title-code">
+                                    EUROPULL MOTORIZED TROLLEY, MODEL - EPC-ET W/REMOTE AND CONTROL CABLE, 3TON, 415V/3PHASE/50HZ - 15ET3
+                                </div>
+                                <ul class="model-specs-list">
+                                    <li><span>Capacity</span><strong>3 Ton (3T)</strong></li>
+                                    <li><span>Model</span><strong>EPC-ET</strong></li>
+                                    <li><span>Power</span><strong>415V / 3Ph / 50Hz</strong></li>
+                                    <li><span>Includes</span><strong>Remote &amp; Control Cable</strong></li>
+                                </ul>
+                            </div>
+                            <div class="card-actions">
+                                <button type="button" class="btn-quote-sm" data-sku="15ET3"
+                                    data-title="EUROPULL MOTORIZED TROLLEY, MODEL - EPC-ET W/REMOTE AND CONTROL CABLE, 3TON, 415V/3PHASE/50HZ - 15ET3">
+                                    Request Quote
+                                </button>
+                                <button type="button" class="btn-cart-sm" data-sku="15ET3"
+                                    data-title="EUROPULL MOTORIZED TROLLEY, MODEL - EPC-ET W/REMOTE AND CONTROL CABLE, 3TON, 415V/3PHASE/50HZ - 15ET3">
+                                    + Quote Cart
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Model 4: 5 Ton (15ET5) -->
+                    <div class="col-md-6 col-xl-3">
+                        <article class="model-card" id="model-15et5">
+                            <div>
+                                <div class="model-img-wrap">
+                                    <img src="/assets/img/products/europull-motorized-trolley.jpg"
+                                        alt="Europull Motorized Trolley 5 Ton Model EPC-ET SKU 15ET5">
+                                </div>
+                                <span class="sku-badge">SKU: 15ET5 &bull; 5 TON</span>
+                                <h2>5 Ton Motorized Trolley (EPC-ET)</h2>
+                                <div class="erp-title-code">
+                                    EUROPULL MOTORIZED TROLLEY, MODEL - EPC-ET W/REMOTE AND CONTROL CABLE, 5TON, 415V/3PHASE/50HZ -15ET5
+                                </div>
+                                <ul class="model-specs-list">
+                                    <li><span>Capacity</span><strong>5 Ton (5T)</strong></li>
+                                    <li><span>Model</span><strong>EPC-ET</strong></li>
+                                    <li><span>Power</span><strong>415V / 3Ph / 50Hz</strong></li>
+                                    <li><span>Includes</span><strong>Remote &amp; Control Cable</strong></li>
+                                </ul>
+                            </div>
+                            <div class="card-actions">
+                                <button type="button" class="btn-quote-sm" data-sku="15ET5"
+                                    data-title="EUROPULL MOTORIZED TROLLEY, MODEL - EPC-ET W/REMOTE AND CONTROL CABLE, 5TON, 415V/3PHASE/50HZ -15ET5">
+                                    Request Quote
+                                </button>
+                                <button type="button" class="btn-cart-sm" data-sku="15ET5"
+                                    data-title="EUROPULL MOTORIZED TROLLEY, MODEL - EPC-ET W/REMOTE AND CONTROL CABLE, 5TON, 415V/3PHASE/50HZ -15ET5">
+                                    + Quote Cart
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Side-by-Side Comparison Table -->
+                <div class="bg-white border rounded-3 p-4 mb-5">
+                    <h2 class="h4 fw-bold mb-3">Quick Comparison — All 4 Europull Motorized Trolley Models</h2>
+                    <div class="table-responsive">
+                        <table class="table table-bordered align-middle mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Rated Capacity</th>
+                                    <th>Model</th>
+                                    <th>Electrical Rating</th>
+                                    <th>SKU</th>
+                                    <th>ERP Product Title</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>1 Ton</strong></td>
+                                    <td>EPT</td>
+                                    <td>415V / 3-Phase / 50Hz</td>
+                                    <td><code>15ET1</code></td>
+                                    <td>EUROPULL MOTORIZED TROLLEY, MODEL - EPT W/REMOTE AND CONTROL CABLE, 1TON, 415V/3PHASE/50HZ - 15ET1</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>2 Ton</strong></td>
+                                    <td>EPT</td>
+                                    <td>415V / 3-Phase / 50Hz</td>
+                                    <td><code>15ET2</code></td>
+                                    <td>EUROPULL MOTORIZED TROLLEY, MODEL - EPT W/REMOTE AND CONTROL CABLE, 2 TON, 415V/3PHASE/50HZ - 15ET2</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>3 Ton</strong></td>
+                                    <td>EPC-ET</td>
+                                    <td>415V / 3-Phase / 50Hz</td>
+                                    <td><code>15ET3</code></td>
+                                    <td>EUROPULL MOTORIZED TROLLEY, MODEL - EPC-ET W/REMOTE AND CONTROL CABLE, 3TON, 415V/3PHASE/50HZ - 15ET3</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>5 Ton</strong></td>
+                                    <td>EPC-ET</td>
+                                    <td>415V / 3-Phase / 50Hz</td>
+                                    <td><code>15ET5</code></td>
+                                    <td>EUROPULL MOTORIZED TROLLEY, MODEL - EPC-ET W/REMOTE AND CONTROL CABLE, 5TON, 415V/3PHASE/50HZ -15ET5</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Commercial Overview (EN + AR) & Assistance Sidebar -->
+                <div class="row g-4">
+                    <div class="col-lg-8">
+                        <div class="bg-white border rounded-3 p-4">
+                            <h3 class="h5 fw-bold mb-3">Commercial Overview &amp; Applications</h3>
+                            <p>The <strong>Europull 3-Phase Motorized Trolley</strong> series (1T, 2T, 3T, and 5T) is engineered for smooth motorized beam travel with overhead hoists and chain blocks in industrial workshops, warehouses, fabrication facilities, and logistics centers across Saudi Arabia. Every model operates on <strong>415V / 3-Phase / 50Hz</strong> and includes a pendant remote and control cable.</p>
+                            <div class="arabic_content" dir="rtl">
+                                <h4 class="h6 fw-bold mb-2 text-end">الوصف التجاري</h4>
+                                <p class="mb-0 text-end">تتوفر عربات الرفع الكهربائية ثلاثية الطور من <strong>يوروبول (Europull)</strong> بجميع الفئات (1 طن، 2 طن، 3 طن، و5 طن) برموز <strong>15ET1 و15ET2 و15ET3 و15ET5</strong> بتشغيل 415 فولت / 3 فاز / 50 هرتز مع ريموت وكابل تحكم للتوريد الصناعي في جميع أنحاء المملكة العربية السعودية.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="related_info p-4" style="background: #f8f8f8; border-radius: 8px;">
+                            <h5 class="mb-3" style="font-weight: 700;">Need Assistance?</h5>
+                            <p class="small text-muted">Contact our technical team in KSA for beam-flange compatibility or bulk project quotes.</p>
+                            <hr>
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="ri-phone-fill me-3" style="color: var(--main-color); font-size: 20px;"></i>
+                                <div>
+                                    <div class="small text-muted">Call Us</div>
+                                    <a href="tel:+966544580607" style="font-weight: 700; color: #222;">+966 54 458 0607</a>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <i class="ri-mail-fill me-3" style="color: var(--main-color); font-size: 20px;"></i>
+                                <div>
+                                    <div class="small text-muted">Email Us</div>
+                                    <a href="mailto:enquiry@onshoretechnical.com.sa" style="font-weight: 700; color: #222;">enquiry@onshoretechnical.com.sa</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer_container">
+                <div class="footer_column">
+                    <div class="footer_logo">
+                        <a href="/" aria-label="Onshore Technical Supplies Homepage">
+                            <img src="/assets/img/logo.png" class="img-fluid" alt="Onshore Technical Supplies Logo"
+                                width="180" height="42">
+                        </a>
+                    </div>
+
+                    <p class="footer_desc">Providing reliable technical supplies and innovative solutions to empower
+                        industries with quality and trust</p>
+
+                    <ul class="social_links">
+                        <li><a href="https://www.facebook.com/profile.php?id=61578903729677" target="_blank" rel="noopener noreferrer"
+                                aria-label="Visit Onshore Technical Supplies on Facebook"><i
+                                    class="ri-facebook-circle-line"></i></a></li>
+
+                        <li><a href="https://www.instagram.com/onshore_technical_supply/" target="_blank" rel="noopener noreferrer"
+                                aria-label="Visit Onshore Technical Supplies on Instagram"><i
+                                    class="ri-instagram-line"></i></a></li>
+
+                        <li><a href="https://www.youtube.com/@OnshoreTechnicalSuppliesSaudi" target="_blank" rel="noopener noreferrer"
+                                aria-label="Visit Onshore Technical Supplies on YouTube"><i
+                                    class="ri-youtube-fill"></i></a></li>
+
+                        <li><a href="https://www.linkedin.com/company/108125902/" target="_blank" rel="noopener noreferrer"
+                                aria-label="Visit Onshore Technical Supplies on LinkedIn"><i
+                                    class="ri-linkedin-box-fill"></i></a></li>
+
+                        <li><a href="https://www.snapchat.com/add/onshore_ksa?share_id=9jj0RbG2wOs&locale=en-US"
+                                target="_blank" rel="noopener noreferrer" aria-label="Visit Onshore Technical Supplies on Snapchat"><i
+                                    class="ri-snapchat-line"></i></a></li>
+
+                        <li><a href="https://www.tiktok.com/@onshoretechnicalsupply?_t=ZS-8z086rA2jK5&_r=1"
+                                target="_blank" rel="noopener noreferrer" aria-label="Visit Onshore Technical Supplies on TikTok"><i
+                                    class="fa-brands fa-tiktok"></i></a></li>
+                    </ul>
+                </div>
+
+                <div class="footer_column">
+                    <h6 class="footer_title">More Links</h6>
+                    <ul>
+                        <li><i class="fa-solid fa-angles-right"></i> <a href="/"> Home</a></li>
+                        <li><i class="fa-solid fa-angles-right"></i> <a href="/about.html"> About Us</a></li>
+                        <li><i class="fa-solid fa-angles-right"></i> <a href="/industries.html"> Industries</a></li>
+                        <li><i class="fa-solid fa-angles-right"></i> <a href="/products.html"> Products</a></li>
+                        <li><i class="fa-solid fa-angles-right"></i> <a href="/brands.html"> Brands</a></li>
+                        <li><i class="fa-solid fa-angles-right"></i> <a href="/blog.html"> News &amp; Blogs</a></li>
+                        <li><i class="fa-solid fa-angles-right"></i> <a href="/career.html"> Careers</a></li>
+                        <li><i class="fa-solid fa-angles-right"></i> <a href="/contact.html"> Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer_column contact-details">
+                    <h6 class="footer_title">Get In Touch</h6>
+
+                    <p>Location</p>
+                    <span>ONSHORE TECHNICAL SUPPLIES CO, <br>
+                        Al Muhammadiyah District, <br>
+                        Dammam 32242, Kingdom of Saudi Arabia (KSA)</span>
+
+                    <p>Mobile</p>
+                    <a href="tel:+966544580607">+966 54 458 0607</a> / <a href="tel:+966543496776">+966 54 349 6776</a>
+
+                    <p>E-Mail Address</p>
+                    <a href="mailto:enquiry@onshoretechnical.com.sa">enquiry@onshoretechnical.com.sa</a>
+                </div>
+            </div>
+
+            <div class="copyright text-center">
+                <p>© 2026 <span style="color:#0177c6;">Onshore</span> All rights reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/assets/js/cart.js?v=5.3"></script>
+
+    <!-- Custom WhatsApp Widget -->
+    <div class="whatsapp-widget">
+        <div class="wa-button" id="wa-toggle" role="button" aria-label="Toggle WhatsApp Chat" tabindex="0">
+            <i class="fa-brands fa-whatsapp"></i>
+        </div>
+
+        <div class="wa-popup" id="wa-popup">
+            <div class="wa-header">
+                <div class="wa-avatar">
+                    <i class="fa-solid fa-headset" style="color: #095E54; font-size: 24px;"></i>
+                </div>
+                <div class="wa-info">
+                    <h5>Onshore Technical</h5>
+                    <p>Typically replies in minutes</p>
+                </div>
+                <button type="button" class="close-btn" id="wa-close" aria-label="Close WhatsApp Chat">&times;</button>
+            </div>
+
+            <div class="wa-body">
+                <div class="wa-message">
+                    Hi there 👋<br>
+                    How can we help you today with Europull Motorized Trolleys?
+                </div>
+            </div>
+
+            <div class="wa-footer">
+                <a href="https://wa.me/966544580607?text=Hello,%20I%20am%20interested%20in%20Europull%203-Phase%20Motorized%20Trolley%20models%20(1T-5T)!" class="wa-start-chat" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-whatsapp"></i> Start Chat
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const waToggle = document.getElementById('wa-toggle');
+            const waPopup = document.getElementById('wa-popup');
+            const waClose = document.getElementById('wa-close');
+
+            function markWhatsAppClosed() {
+                try { localStorage.setItem('waClosedAt', Date.now()); } catch (e) {}
+            }
+
+            if (waToggle && waPopup) {
+                waToggle.addEventListener('click', function() {
+                    waPopup.classList.toggle('active');
+                });
+            }
+            if (waClose && waPopup) {
+                waClose.addEventListener('click', function() {
+                    waPopup.classList.remove('active');
+                    markWhatsAppClosed();
+                });
+            }
+            document.addEventListener('click', function(event) {
+                if (waPopup && waPopup.classList.contains('active') && !event.target.closest('.whatsapp-widget')) {
+                    waPopup.classList.remove('active');
+                    markWhatsAppClosed();
+                }
+            });
+        });
+    </script>
+
+    <script src="/assets/js/main.js?v=4.8"></script>
+    <!-- Firebase Logic -->
+    <script type="module" src="/assets/js/auth.js?v=4.7"></script>
+</body>
+
+</html>
